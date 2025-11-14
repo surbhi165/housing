@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - BinaBroker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>BinaBroker</h1>
+            <nav>
+                <span id="user-email" style="margin-right: 15px; font-weight: bold; color: #f9f9f9;">user@example.com</span>
+                <a href="dashboard.html">My Dashboard</a>
+                <button id="logout-btn" class="btn btn-danger">Logout</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container home-main-content">
+        
+        <section class="card-style search-section attractive-search">
+            <h2>Start Your Search Now. No Broker, Just Owner.</h2>
+            <form id="search-form" class="search-form">
+                <div class="input-group">
+                    <label for="search-city">City</label>
+                    <select id="search-city">
+                        <option value="">All Cities</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bangalore">Bangalore</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="search-type">Property Type</label>
+                    <select id="search-type">
+                        <option value="">All Types</option>
+                        <option value="Sale">For Sale</option>
+                        <option value="Rent">For Rent</option>
+                    </select>
+                </div>
+                <button type="button" id="search-btn" class="btn btn-primary search-large-btn">Search Flats</button>
+            </form>
+        </section>
+
+        <section class="card-style ai-filter-section">
+            <h3>🧠 AI-Powered Smart Ranking</h3>
+            <p>Rank properties based on your personal priorities. The AI will sort results using a weighted score (50/30/20).</p>
+            <div class="priority-selection">
+                <div class="input-group">
+                    <label for="priority-1">Priority 1 (50% Weight)</label>
+                    <select id="priority-1">
+                        <option value="none">Select Priority</option>
+                        <option value="safetyRating">Safety Rating</option>
+                        <option value="commuteTime">Commute Time (Lower is better)</option>
+                        <option value="walkabilityScore">Walkability Score</option>
+                        <option value="price_rent">Price (Lower is better)</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="priority-2">Priority 2 (30% Weight)</label>
+                    <select id="priority-2">
+                        <option value="none">Select Priority</option>
+                        <option value="safetyRating">Safety Rating</option>
+                        <option value="commuteTime">Commute Time (Lower is better)</option>
+                        <option value="walkabilityScore">Walkability Score</option>
+                        <option value="price_rent">Price (Lower is better)</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="priority-3">Priority 3 (20% Weight)</label>
+                    <select id="priority-3">
+                        <option value="none">Select Priority</option>
+                        <option value="safetyRating">Safety Rating</option>
+                        <option value="commuteTime">Commute Time (Lower is better)</option>
+                        <option value="walkabilityScore">Walkability Score</option>
+                        <option value="price_rent">Price (Lower is better)</option>
+                    </select>
+                </div>
+                <button id="rank-btn" class="btn btn-secondary">Apply Smart Ranking</button>
+            </div>
+        </section>
+
+        <h2 id="listing-title" style="margin-top: 2rem;">All Available Properties</h2>
+        <section id="property-grid" class="property-grid">
+            </section>
+
+    </main>
+
+    <footer>
+        <div class="container extended-footer">
+            <div class="footer-column">
+                <h4>BinaBroker</h4>
+                <p>Simplifying real estate by removing the middleman. Zero hassle, zero commission.</p>
+                <div class="social-links">
+                    <a href="#">F</a> | <a href="#">T</a> | <a href="#">L</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="home.html">Search Properties</a></li>
+                    <li><a href="#">List Your Property</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Rental Agreement Drafting</a></li>
+                    <li><a href="#">Legal Assistance</a></li>
+                    <li><a href="#">Virtual Tour Guide</a></li>
+                    <li><a href="#">KYN Neighbourhood Scores</a></li>
+                </ul>
+            </div>
+            <div class="footer-column contact-info">
+                <h4>Contact Us</h4>
+                <p>Email: support@binabroker.com</p>
+                <p>Phone: +91 99999 88888</p>
+                <p>Address: Tech Park, New Delhi, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BinaBroker Technologies Pvt. Ltd. | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1049 @@
+
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #f8f9fa;
+    --text-color: #333;
+    --border-color: #ddd;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* --- Login Page --- */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f7f6;
+}
+
+.login-box {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-box h2 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.login-box p {
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #fff;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.error-msg {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+.note {
+    font-size: 0.8rem;
+    color: #999;
+    margin-top: 1.5rem;
+}
+
+/* --- Global Styles (आगे के पेज के लिए) --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+header {
+    background: #fff;
+    padding: 1rem 1.5rem;
+    box-shadow: var(--shadow);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+.user-actions a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* style.css (नीचे यह कोड Add करें) */
+
+/* --- Home Page: Hero Section --- */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.pexels.com/photos/186077/pexels-photo-186077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    background-position: center;
+    padding: 6rem 1.5rem;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.search-bar {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+    gap: 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.search-bar select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#search-btn {
+    width: 200px; /* Fixed width for search button */
+}
+
+/* --- Home Page: Property Grid --- */
+#listing-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary-color);
+    display: inline-block;
+}
+
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.property-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.property-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.property-details {
+    padding: 1.25rem;
+}
+
+.property-details h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.property-price {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.property-info {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.property-info span {
+    margin-right: 1rem;
+}
+
+.owner-info {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #006400; /* Dark green */
+    border-top: 1px solid var(--border-color);
+    padding-top: 1rem;
+}
+
+/* style.css (नीचे यह कोड Add करें) */
+
+/* --- Details Page --- */
+.card-style {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+.flat-header h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.flat-header .price {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+/* Image Gallery (Sare flat ka image) */
+.image-gallery {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Main image large, others small */
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.main-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.thumbnail-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.thumbnail-images img {
+    width: 100%;
+    height: 140px; /* Adjust height for 3 images */
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.thumbnail-images img:hover {
+    opacity: 1;
+}
+
+/* KYP - Know Your Property */
+.kyp-section {
+    display: flex;
+    gap: 2rem;
+}
+
+.kyp-details {
+    flex-basis: 65%; /* Details take more space */
+}
+
+.kyp-details h3, .kyp-owner h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+}
+
+.amenities-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+}
+
+.amenities-list li {
+    background: var(--secondary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.kyp-owner {
+    flex-basis: 35%;
+    background: #f4f7f6;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.kyp-owner .owner-name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #006400;
+    margin-bottom: 0.5rem;
+}
+.kyp-owner .no-broker {
+    font-weight: 500;
+}
+
+/* Booking Section */
+.booking-section {
+    max-width: 600px;
+    margin: 2rem auto; /* Center the booking box */
+}
+
+.booking-section h3 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+#booking-date {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#book-now-btn {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.success-msg {
+    color: green;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+/* style.css (नीचे यह कोड Add करें) */
+
+/* --- Dashboard Styles --- */
+.page-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 2rem 0 1.5rem;
+    color: var(--text-color);
+}
+
+.booking-item {
+    display: flex;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+    align-items: center;
+}
+
+.booking-item img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.booking-details {
+    padding: 1.5rem;
+    flex-grow: 1;
+}
+
+.booking-details h4 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.status-badge {
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+    display: inline-block;
+}
+
+.status-confirmed {
+    background-color: #28a745; /* Green */
+}
+
+.status-cancelled {
+    background-color: #dc3545; /* Red */
+}
+
+.status-refund {
+    background-color: #ffc107; /* Yellow */
+    color: #333;
+}
+
+.action-section {
+    padding: 1.5rem;
+    text-align: right;
+    border-left: 1px solid var(--border-color);
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+    padding: 0.5rem 1rem;
+}
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.refund-msg {
+    color: #dc3545;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+/* style.css (नीचे यह कोड Add करें) */
+
+/* --- Payment Page Layout --- */
+.payment-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr; /* Summary small, form large */
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+/* Booking Summary */
+.booking-summary h3, .payment-form h3 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+#summary-details p {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.total-amount {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 2px dashed var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+/* Payment Form */
+.split-input {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.payment-form .note {
+    font-size: 0.8rem;
+    color: #999;
+    margin-bottom: 1rem;
+}
+
+/* style.css (Unique Features Addition) */
+
+/* --- Neighborhood Score & Price Breakdown Styles --- */
+.unique-features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.score-card {
+    background: #f4f7f6;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.score-card h4 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.score-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed #ddd;
+    font-size: 0.95rem;
+}
+
+.score-value {
+    font-weight: 500;
+    color: #006400; /* Green for positive values */
+}
+
+/* Price Calculator/Breakdown */
+.price-breakdown-card {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
+}
+
+.total-cost {
+    padding-top: 1rem;
+    margin-top: 1rem;
+    border-top: 2px solid var(--primary-color);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Owner Response Rate Badge */
+.owner-response-badge {
+    background-color: #e6f7ff; /* Light Blue */
+    color: #007bff;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: block;
+    margin-top: 0.75rem;
+}
+
+/* style.css (AI and Smart Filter Styles) */
+
+/* Smart Filter Section on home.html */
+.ai-filter-section {
+    margin-top: 2rem;
+    padding: 1.5rem;
+}
+
+.priority-selection {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-end;
+    margin-top: 1rem;
+    /* Responsive layout for smaller screens */
+    flex-wrap: wrap; 
+}
+
+.priority-selection .input-group {
+    flex-grow: 1;
+    min-width: 150px;
+}
+
+.priority-selection .btn {
+    flex-shrink: 0;
+}
+
+/* AI Chatbot Styles on details.html */
+.ai-chat-toggle-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    border-radius: 50px;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.ai-chatbot-container {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 350px;
+    height: 450px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+    display: none; /* Starts hidden */
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.ai-chat-header {
+    background: var(--primary-color);
+    color: white;
+    padding: 10px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ai-chat-window {
+    flex-grow: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background: #f8f8f8;
+    display: flex;
+    flex-direction: column; /* Important for message alignment */
+}
+
+.ai-chat-input-area {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #eee;
+}
+
+#ai-chat-input {
+    flex-grow: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+#ai-chat-send {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+}
+
+.message {
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    max-width: 80%;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.user-message {
+    background: #e1ffc7;
+    align-self: flex-end;
+    margin-left: auto;
+    text-align: right;
+}
+
+.ai-message {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    align-self: flex-start;
+    margin-right: auto;
+    text-align: left;
+}
+
+/* style.css (INDEX PAGE ENHANCEMENTS) */
+
+/* 1. Hero Section (Attractive Background) */
+.index-header {
+    background-color: var(--primary-color); 
+    padding: 15px 0;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #0056b3 0%, #0080ff 100%); 
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero-section p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* 2. Login Layout */
+.login-page-main {
+    padding: 20px;
+}
+
+.login-wrapper {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    max-width: 1000px; /* Optional: limit width */
+    margin: 0 auto;
+}
+
+.login-card {
+    flex: 1;
+    min-width: 350px;
+}
+
+/* 3. Testimonial/Rotating Image Section */
+.testimonial-section {
+    flex: 1;
+    min-width: 400px;
+    background-color: #f1f7ff; /* Light blue background for attraction */
+    border: 1px solid #cceeff;
+    position: relative;
+    overflow: hidden; /* Important for rotation */
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.testimonial-slider {
+    position: relative;
+    height: 150px; /* Define space for rotation */
+}
+
+.testimonial-item {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    opacity: 0;
+    transition: opacity 1s ease-in-out; /* Smooth transition/rotation effect */
+    padding: 0 20px;
+    font-style: italic;
+    color: #333;
+}
+
+.testimonial-item.active {
+    opacity: 1;
+}
+
+.testimonial-item p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+.testimonial-item .user-name {
+    font-weight: bold;
+    margin-top: 10px;
+    color: var(--primary-color);
+}
+
+
+/* 4. Extended Footer */
+footer {
+    background-color: #333;
+    color: #f9f9f9;
+    padding-top: 40px;
+    margin-top: 40px;
+}
+
+.extended-footer {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #555;
+    flex-wrap: wrap; /* Make it responsive */
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-column h4 {
+    color: var(--secondary-color); /* Highlight color */
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.footer-column p {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.footer-column ul li a:hover {
+    color: var(--primary-color);
+}
+
+.social-links a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.8rem;
+    background-color: #222;
+}
+
+/* 5. Responsiveness for Index Page */
+@media (max-width: 850px) {
+    .login-wrapper {
+        flex-direction: column;
+    }
+    .testimonial-section {
+        min-width: auto; 
+        width: 100%;
+    }
+    .extended-footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* style.css (HOME PAGE AESTHETICS AND EXTENDED FOOTER REUSE) */
+
+/* 1. Enhanced Home Page Layout and Spacing */
+.home-main-content {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* 2. Attractive Search Section */
+.attractive-search {
+    background: #eef4f9; /* Light, clean background */
+    border: 1px solid #d0e0ed;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Soft shadow */
+    text-align: center;
+}
+
+.attractive-search h2 {
+    color: var(--primary-color);
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.search-form {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.search-form .input-group {
+    min-width: 150px;
+    flex-grow: 1;
+    text-align: left;
+}
+
+.search-large-btn {
+    padding: 10px 30px;
+    font-size: 1.1rem;
+    height: 40px; /* Match height of select/input */
+}
+
+/* 3. Property Grid Enhancements (making cards feel premium) */
+.property-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.property-card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+}
+
+
+/* 4. Footer Styles (Copied from index.html for consistency) */
+footer {
+    background-color: #333;
+    color: #f9f9f9;
+    padding-top: 40px;
+    margin-top: 40px;
+}
+
+.extended-footer {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #555;
+    flex-wrap: wrap; 
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-column h4 {
+    color: var(--secondary-color); 
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.footer-column p {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.footer-column ul li a:hover {
+    color: var(--primary-color);
+}
+
+.social-links a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.8rem;
+    background-color: #222;
+}
+
+/* Ensure responsiveness for the footer on smaller screens */
+@media (max-width: 850px) {
+    .search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .search-large-btn {
+        width: 100%;
+    }
+    .extended-footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BinaBroker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="index-header">
+        <div class="container">
+            <h1>BinaBroker</h1>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content container">
+            <h2>Find Your Home. Skip the Commission.</h2>
+            <p>India's leading platform connecting verified owners and genuine buyers/tenants directly. Zero Brokerage. Pure Deals.</p>
+        </div>
+    </section>
+
+    <main class="container login-page-main">
+        <div class="login-wrapper">
+            
+            <section class="card-style login-card">
+                <h2>Welcome Back</h2>
+                <form id="login-form">
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="user@example.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" required placeholder="password">
+                    </div>
+                    <p id="error-msg" class="error-msg"></p>
+                    <button type="submit" class="btn btn-primary login-btn">Login</button>
+                    <p class="signup-prompt">Don't have an account? <a href="#">Sign Up Now</a></p>
+                </form>
+            </section>
+            
+            <section class="testimonial-section card-style">
+                <h3>Hear from our Happy Users!</h3>
+                <div class="testimonial-slider">
+                    <div class="testimonial-item active">
+                        <p>"Saved ₹50,000 in brokerage fees! The process was fast and the owner was transparent."</p>
+                        <p class="user-name">- Rohit K., Buyer</p>
+                    </div>
+                    <div class="testimonial-item">
+                        <p>"The AI Smart Ranking helped me find the perfect flat near my office based on commute time."</p>
+                        <p class="user-name">- Priya S., Tenant</p>
+                    </div>
+                     <div class="testimonial-item">
+                        <p>"Listing was easy. Found a tenant within 3 days without any middleman hassle."</p>
+                        <p class="user-name">- Mr. Sharma, Owner</p>
+                    </div>
+                    </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container extended-footer">
+            <div class="footer-column">
+                <h4>BinaBroker</h4>
+                <p>Simplifying real estate by removing the middleman. Zero hassle, zero commission.</p>
+                <div class="social-links">
+                    <a href="#">F</a> | <a href="#">T</a> | <a href="#">L</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="home.html">Search Properties</a></li>
+                    <li><a href="#">List Your Property</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Rental Agreement Drafting</a></li>
+                    <li><a href="#">Legal Assistance</a></li>
+                    <li><a href="#">Virtual Tour Guide</a></li>
+                    <li><a href="#">KYN Neighbourhood Scores</a></li>
+                </ul>
+            </div>
+            <div class="footer-column contact-info">
+                <h4>Contact Us</h4>
+                <p>Email: support@binabroker.com</p>
+                <p>Phone: +91 99999 88888</p>
+                <p>Address: Tech Park, New Delhi, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BinaBroker Technologies Pvt. Ltd. | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const items = document.querySelectorAll('.testimonial-item');
+            let currentIndex = 0;
+
+            function showNextTestimonial() {
+                // Hide current item
+                items[currentIndex].classList.remove('active');
+                
+                // Calculate next index
+                currentIndex = (currentIndex + 1) % items.length;
+                
+                // Show next item
+                items[currentIndex].classList.add('active');
+            }
+
+            // Start rotation every 5 seconds
+            setInterval(showNextTestimonial, 5000); 
+        });
+    </script>
+</body>
+</html>

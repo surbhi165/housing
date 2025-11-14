@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flat Details - BinaBroker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>BinaBroker</h1>
+            <nav>
+                <span id="user-email" style="margin-right: 15px; font-weight: bold; color: #f9f9f9;">user@example.com</span>
+                <a href="home.html">Back to Home</a>
+                <button id="logout-btn" class="btn btn-danger">Logout</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div id="flat-details-content">
+            </div>
+
+        <section class="card-style action-panel">
+            <h2>Schedule a Visit</h2>
+            <div class="visit-options">
+                <div class="input-group" style="flex-grow: 1;">
+                    <label for="booking-date">Select Date & Time</label>
+                    <input type="datetime-local" id="booking-date" required>
+                </div>
+                <button id="virtual-tour-btn" class="btn btn-secondary">Book Virtual Tour</button>
+                <button id="book-now-btn" class="btn btn-primary">Proceed to Booking (Pay Advance)</button>
+            </div>
+            <p id="booking-msg" style="margin-top: 10px;"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 BinaBroker. Zero Brokerage Guaranteed.</p>
+    </footer>
+
+    <div id="ai-chatbot" class="ai-chatbot-container">
+        <div id="ai-chat-header" class="ai-chat-header">
+            🤖 BinaBroker AI Assistant
+            <span id="ai-chat-close" style="cursor:pointer;">&times;</span>
+        </div>
+        <div id="ai-chat-window" class="ai-chat-window">
+            <div class="message ai-message">Hello! I am your BinaBroker AI Assistant. Ask me anything specific about this flat (e.g., 'tell me about the owner' or 'is it safe?').</div>
+        </div>
+        <div class="ai-chat-input-area">
+            <input type="text" id="ai-chat-input" placeholder="Ask a question..." />
+            <button id="ai-chat-send">Send</button>
+        </div>
+    </div>
+    
+    <button id="ai-chat-toggle" class="btn btn-primary ai-chat-toggle-btn">🤖 Talk to AI</button>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
